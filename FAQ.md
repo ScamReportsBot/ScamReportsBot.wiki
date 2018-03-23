@@ -1,4 +1,4 @@
-Here is a list of our FAQ. 
+# Here is a list of our FAQ. 
 
 Q. Can I report scammers on other games besides Roblox?
 A. Unfortunately as of right now we only take requests regarding Roblox Scammers. Eventually, we will make it where you can report a scammer even if it is not Roblox related.
