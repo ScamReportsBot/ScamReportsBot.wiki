@@ -9,3 +9,4 @@ Feel free to join our support Server Here: [Discord](https://discord.gg/3dECRh8)
 <a href="https://discordbots.org/bot/403769002700046340" >
   <img src="https://discordbots.org/api/widget/403769002700046340.svg" alt="Discord Music Bot" />
 </a>
+<iframe src="https://discordapp.com/widget?id=400508946709872660&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
