@@ -1,5 +1,6 @@
-# The prefix for right now is !
-# Custom Prefixes will be dropping in the next update.
+# Welcome to The Scam Reports Command Page!
+The prefix for right now is !
+Custom Prefixes will be dropping in the next update.
 
 Here are the list of current commands, we will be adding more soon!
 * !Report- You can report a scammer through roblox. Abusing this system will get you blacklisted.
