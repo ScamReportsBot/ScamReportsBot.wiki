@@ -1,0 +1,1 @@
+Since Scam Reports Is a newly made bot, it might have bugs. Therefore the bot might be up one minute but crash another due to code. We have been working our butts off to fix the issue and we **THINK** we have the issue resolved. If any more errors or issues occur, please let us know by joining the support server RDR:https://discord.gg/3dECRh8 . 
