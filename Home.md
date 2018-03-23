@@ -5,3 +5,4 @@ We hope you enjoy using our bot!
 * [About ](https://github.com/ScamReportsBot/ScamReportsBot/wiki/About)
 * [Commands](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Commands)
 * [Bugs](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Bugs)
+
