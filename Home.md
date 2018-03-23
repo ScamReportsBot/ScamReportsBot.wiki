@@ -3,3 +3,4 @@ We hope you enjoy using our bot!
 
 **To get to know the bot, please click on the links below, as they will help you get to understand the bot.**
 * [Commands](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Commands)
+* [Bugs](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Bugs)
