@@ -6,3 +6,4 @@ We hope you enjoy using our bot!
 * [Commands](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Commands)
 * [Bugs](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Bugs)
 
+Keep your eye out! New links will arrive soon.
