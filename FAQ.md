@@ -1,12 +1,10 @@
 # Here is a list of our FAQ. 
 
-Q. Can I report scammers on other games besides Roblox?
+`Q. Can I report scammers on other games besides Roblox?`
+`A. Unfortunately as of right now we only take requests regarding Roblox Scammers. Eventually, we will make it where you can report a scammer even if it is not Roblox related.`
 
-A. Unfortunately as of right now we only take requests regarding Roblox Scammers. Eventually, we will make it where you can report a scammer even if it is not Roblox related.
-
-Q. Is there any way I can get off the Scammer List?
-
-A. No you can not. Unless you were falsely reported and you have proof.
+`Q. Is there any way I can get off the Scammer List?`
+`A. No you can not. Unless you were falsely reported and you have proof.`
 
 Q. What is your Support server on discord?
 
