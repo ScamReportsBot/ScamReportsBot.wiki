@@ -1,0 +1,1 @@
+Welcome to Scam Reports Bot. If you need any help regarding the bot what so ever, Feel free to join our support server RDR:https://discord.gg/3dECRh8
