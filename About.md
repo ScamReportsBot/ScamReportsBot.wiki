@@ -6,4 +6,4 @@ Scam Reports Bot was made to help the Roblox community identify the scammers wit
 
 Feel free to join our support Server Here: [Discord](https://discord.gg/3dECRh8)
 
-<iframe src="https://discordapp.com/widget?id=400508946709872660&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
+`<iframe src="https://discordapp.com/widget?id=400508946709872660&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>`
