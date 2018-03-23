@@ -7,6 +7,7 @@ Scam Reports Bot was made to help the Roblox community identify the scammers wit
 Feel free to join our support Server Here: [Discord](https://discord.gg/3dECRh8)
 
 Invite the bot here: 
+
 <a href="https://discordbots.org/bot/403769002700046340" >
   <img src="https://discordbots.org/api/widget/403769002700046340.svg" alt="Discord Music Bot" />
 </a>
