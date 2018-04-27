@@ -7,5 +7,6 @@ We hope you enjoy using our bot!
 * [FAQ](https://github.com/ScamReportsBot/ScamReportsBot/wiki/FAQ)
 * [Bugs](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Bugs)
 * [Custom Prefixes](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Custom-Prefix)
+* [Invite the bot using discord bots](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Invite)
 
 Keep your eye out! New links will arrive soon.
