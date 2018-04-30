@@ -1,4 +1,4 @@
-# Scam Reports Bot is Owned By Scooby and was coded by ethanlaj.
+# Scam Reports is Owned By Scooby and was coded by ethanlaj.
 
 Scam Reports Bot was made to help the Roblox community identify the scammers within the roblox community.
 
