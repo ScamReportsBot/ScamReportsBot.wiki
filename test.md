@@ -1,1 +1,1 @@
-<script src="https://embed.selly.gg"></script>
+`<script src="https://embed.selly.gg"></script>`
