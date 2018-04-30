@@ -14,6 +14,6 @@ A3. The link to our Server is: https://discord.gg/3dECRh8
 
 Q4. How do I invite your bot?
 
-A4. To invite our bot click this link here: [Invite Bot Here](https://discordapp.com/oauth2/authorize?client_id=403769002700046340&permissions=347201&scope=bot)
+A4. To invite our bot click this link here: [Invite Bot Here](https://discordapp.com/api/oauth2/authorize?client_id=403769002700046340&permissions=469892311&scope=bot)
   
 If these did not answer your question please join our Discord Server [Join Here](https://discord.gg/3dECRh8)
