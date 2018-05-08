@@ -1,9 +1,1 @@
-The link will be released to the public soon! The reason for this is due to the fact the commands are not yet worth the asking price. Stay tuned as the link will be out shortly. The perks we have so far are:
-
-~Special Role in the Server
-
-~Ban scammers- allows you to ban scammers from your server that are in our data base (if any)
-
-~Cross server requesting - allows you to request for things to be made from your own server.Examples of what can be made via roblox: buildings, scripts, etc. (you still have to pay for the actual work)
-
-More commands to come!
+Premium Is now here!  You can buy premium to receive features that no one else has (except other buyers of corse!) The command list for premium is still a WIP but there will be more commands coming soon! The current list of commands are !banscammers which allows you to ban any scammers we have in our database, !request- which allows you to requests builds,scripts, etc from your server, you also get a special role in the server called Scam Reports + which gives you access to channels only Scam Reports + Buyers get to access. Like we said before new commands will be coming soon so watch out for those!!! The price is set at $10.00 but it is totally worth it! You can buy here: https://selly.gg/p/3442c00e or by saying !buypremium in the chat!
