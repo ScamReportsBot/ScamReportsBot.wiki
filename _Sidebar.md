@@ -1,1 +1,1 @@
- If you need any help regarding the bot what so ever, Feel free to join our support server [DR (Discord)](https://discord.gg/3dECRh8)
+ If you need any help regarding the bot what so ever, Feel free to join our support server [Support Server (Discord)](https://discord.gg/53Jgcu5)
