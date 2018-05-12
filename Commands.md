@@ -18,7 +18,7 @@ Public Commands
 ## Premium or +
 *  `!request-` Requests something to be developed for you
 *  `!banscammers-` Bans all scammers from your server
-*  `MORE COMING SOON`
+*  `MORE COMING SOON™️`
 
 
 **More commands to be added**
