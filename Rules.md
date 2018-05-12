@@ -10,3 +10,5 @@
 ## Scam Reports +
 
 *-Refunds for scam reports + are not given if you get yourself blacklisted from the bot for false reports, if the bot gets banned, or if the bot gets discontinued.*
+
+*- We have the right to remove you from scam reports +  If you request something that is not appropriate, submit false reports, or somehow 
