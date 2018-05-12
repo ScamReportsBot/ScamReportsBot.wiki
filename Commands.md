@@ -7,7 +7,7 @@ Here are the list of current commands, we will be adding more soon!
 * `Invite-` Gives you the invite code for the bot.
 * `Server-` Sends you an Invite to the Support server
 * `ScamCheck <user>-` You can check to see if a user who you are about to do a deal with is a scammer, that way you can stay clear of them
-*  `!updates - Gives you our latest updates to the bot
+*  `!updates-` Gives you our latest updates to the bot
 
 
 **More commands to be added**
