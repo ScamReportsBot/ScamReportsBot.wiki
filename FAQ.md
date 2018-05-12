@@ -10,7 +10,7 @@ A2. No you can not. Unless you were falsely reported and you have proof.
 
 Q3. What is your Support server on discord?
 
-A3. The link to our Server is: https://discord.gg/3dECRh8
+A3. The link to our Server is: https://discord.gg/53Jgcu5
 
 Q4. How do I invite your bot?
 
