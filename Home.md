@@ -9,4 +9,6 @@ We hope you enjoy using our bot!
 * [Custom Prefixes](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Custom-Prefix)
 * [Scam Reports +](https://github.com/ScamReportsBot/ScamReportsBot/wiki/Scam-Reports-Plus)
 * [TOS](https://github.com/ScamReportsBot/ScamReportsBot/wiki/TOS)
+
+
 Keep your eye out! New links will arrive soon.
