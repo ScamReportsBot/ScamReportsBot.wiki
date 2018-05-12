@@ -4,3 +4,4 @@
 
 *-We have the right to decline any report that we think is invalid, or that we consider not a scam.*
 
+*- We do not consider the "Free robux scams" a scam unless you can prove that someone has full ownership of that account, and it is not just a bot*
