@@ -6,6 +6,8 @@
 
 *-You understand that any false reports will get you blacklisted from the bot.*
 
+*- We have the right to blacklist you if you take part, or lead a raid.*
+
 *-We have the right to close down reports in the event of a raid.*
 ## Scam Reports +
 
