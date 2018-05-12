@@ -6,3 +6,5 @@
 
 *-We have the right to decline any report that we think is invalid, or that we consider not a scam.*
 
+*-You understand that any false reports will get you blacklisted from the bot*
+
