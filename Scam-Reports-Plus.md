@@ -10,6 +10,9 @@ You will also get a special role in the server called Scam Reports + which gives
 The price is set at $10.00 but it is totally worth it! We also have a more budget friendly plan, for 3 dollars, which gets you 3 months. You can buy here: https://selly.gg/g/849615 or by saying !buypremium in the chat! 
 ## Paypal Payments
 You can also pay Via Paypal. 
+
 For lifetime premium : https://www.paypal.me/scooby29710/10 
+
 For 3 months Premium : https://www.paypal.me/scooby29710/3
+
 Do not click paying for goods or services. In the note please type in your tag: Eg: Scooby#2003
